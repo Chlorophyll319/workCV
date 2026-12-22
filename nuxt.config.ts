@@ -12,7 +12,7 @@ export default defineNuxtConfig({
 
   // 全局 <head> 預設值
   app: {
-    baseURL: process.env.NODE_ENV === 'production' ? '/workCV/' : '/',
+    baseURL: '/',
     head: {
       charset: 'utf-8',
       viewport: 'width=device-width, initial-scale=1',
@@ -20,7 +20,7 @@ export default defineNuxtConfig({
         {
           rel: 'icon',
           type: 'image/svg+xml',
-          href: `${process.env.NODE_ENV === 'production' ? '/workCV' : ''}/logo-color.svg`,
+          href: '/logo-color.svg',
         },
       ],
     },
